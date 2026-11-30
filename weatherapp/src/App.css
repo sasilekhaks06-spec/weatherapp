@@ -1,0 +1,131 @@
+.app {
+  width: min(100% - 30px, 440px);
+  margin: 0 auto;
+  padding: 45px 0;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  color: #f3f8ff;
+  font-size: 34px;
+}
+
+.subtitle {
+  margin: 8px 0 25px;
+  color: #8ca7bd;
+}
+
+.search-section {
+  display: flex;
+  gap: 8px;
+}
+
+.search-section input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #29475e;
+  border-radius: 6px;
+  outline: none;
+  background: #12283a;
+  color: #edf6ff;
+  font-size: 16px;
+}
+
+.search-section input:focus {
+  border-color: #43b9e8;
+}
+
+button {
+  padding: 0 16px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: #198fbe;
+  cursor: pointer;
+}
+
+button:hover { background: #14769d; }
+
+.message {
+  padding: 10px;
+  color: #ffe29a;
+  background: #3a2d13;
+  border-radius: 6px;
+}
+
+.weather-card {
+  margin-top: 20px;
+  padding: 22px;
+  border-radius: 10px;
+  background: #102638;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+  text-align: left;
+}
+
+.location-row,
+.main-weather,
+.weather-details {
+  display: flex;
+}
+
+.location-row {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.weather-card h2 {
+  margin: 0;
+  color: #f3f8ff;
+  font-size: 22px;
+}
+
+.weather-icon { font-size: 42px; }
+
+.main-weather {
+  align-items: center;
+  gap: 18px;
+  margin: 22px 0;
+}
+
+.temperature {
+  margin: 0;
+  color: #ffd166;
+  font-size: 54px;
+  font-weight: bold;
+}
+
+.description {
+  margin: 0;
+  color: #55c4ee;
+  font-size: 19px;
+}
+
+.weather-details {
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 1px solid #29475e;
+  color: #8ca7bd;
+  font-size: 13px;
+}
+
+.weather-details p { margin: 0; }
+.weather-details span,
+.weather-details strong { display: block; }
+.weather-details strong { margin-top: 4px; color: #edf6ff; }
+
+footer {
+  margin-top: 22px;
+  color: #71899d;
+  font-size: 12px;
+}
+
+footer a { color: #55c4ee; }
+
+@media (max-width: 430px) {
+  .app { padding-top: 30px; }
+  .search-section { flex-direction: column; }
+  button { min-height: 42px; }
+  .weather-details { gap: 10px; }
+}

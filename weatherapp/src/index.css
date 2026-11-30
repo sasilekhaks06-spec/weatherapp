@@ -1,0 +1,10 @@
+:root {
+	font-family: Arial, sans-serif;
+	color: #edf6ff;
+	background: #081522;
+	font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
